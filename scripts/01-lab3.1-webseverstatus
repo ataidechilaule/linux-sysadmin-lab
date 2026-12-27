@@ -1,0 +1,12 @@
+```bash
+sudo systemctl status httpd
+
+sudo systemctl start httpd
+
+sudo systemctl status httpd
+
+sudo systemctl stop httpd
+
+sudo systemctl status httpd
+
+```
