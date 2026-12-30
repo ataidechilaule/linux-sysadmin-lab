@@ -36,3 +36,10 @@ Everthing else the broather collection of programs, libraries, resources lives u
 - /usr/local - software installed manually by system administrator, outside distribution package manager.
 - /usr/bin, /usr/sbin, /usr/lib - mentioned on Top-level
 
+# Installing and Updating Software
+- High level packages managers work by downloading metadata - using update command.
+- apt High-level, dpkg as low-level package managers.
+- dnf high-level, RPM as low-level package managers.
+- YaST software manager module, includes network config, user management and system services.
+
+
